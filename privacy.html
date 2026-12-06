@@ -38,8 +38,9 @@ h2{font:900 20px/1.2 Montserrat,sans-serif;text-transform:uppercase;margin:32px 
   <h2>Children</h2>
   <p>Our products are made for kids, but this website and our email list are for grown-ups. We don't knowingly collect personal information from children under 13. If you believe a child has signed up, email us and we will delete it.</p>
 
-  <h2>Cookies and analytics</h2>
-  <p>This site doesn't use advertising cookies. If we add privacy-friendly visit counting, we'll list it here.</p>
+  <h2 id="cookies">Cookies and analytics</h2>
+  <p>This site doesn't use advertising cookies. If you click <b>Accept</b> on the cookie notice, we use Google Analytics to count visits and see which pages and printables are popular. It sets cookies and collects information like pages viewed, approximate location (country/city) and device type. We turned off Google's optional data-sharing settings, and we never use it to identify you or your children. If you click <b>No thanks</b>, Google Analytics doesn't load at all.</p>
+  <p><button type="button" onclick="try{localStorage.removeItem('wsom-consent')}catch(e){};location.reload()" style="font:800 14px Montserrat,Arial,sans-serif;background:#fff;color:#102344;border:2px solid #102344;border-radius:8px;padding:8px 14px;cursor:pointer">Change my cookie choice</button></p>
 
   <h2>Your choices</h2>
   <p>You can ask us to see, correct or delete your information at any time.</p>
@@ -47,5 +48,16 @@ h2{font:900 20px/1.2 Montserrat,sans-serif;text-transform:uppercase;margin:32px 
   <h2>Contact</h2>
   <p>hello@wondersom.co</p>
 </main>
+<div id="ck" role="region" aria-label="Cookie choice" hidden style="position:fixed;left:16px;right:16px;bottom:16px;z-index:99;max-width:560px;margin:0 auto;background:#FFFDF7;border:3px solid #102344;border-radius:12px;box-shadow:5px 5px 0 #102344;padding:14px 16px;font:400 15px/1.45 'Nunito Sans',Arial,sans-serif;color:#102344">
+<p style="margin:0 0 10px">Can we count visits with Google Analytics? It helps us see which printables parents find useful. No ads, and nothing about your kids. <a href="/privacy.html#cookies" style="color:#102344">Privacy</a></p>
+<button id="ck-yes" style="font:800 14px Montserrat,Arial,sans-serif;background:#F5B928;color:#102344;border:2px solid #102344;border-radius:8px;padding:8px 16px;cursor:pointer;margin-right:8px">Accept</button><button id="ck-no" style="font:800 14px Montserrat,Arial,sans-serif;background:#fff;color:#102344;border:2px solid #102344;border-radius:8px;padding:8px 16px;cursor:pointer">No thanks</button>
+</div>
+<script>/* COOKIE CONSENT: Google Analytics loads only after "Accept" */
+(function(){var K="wsom-consent",v=null;try{v=localStorage.getItem(K)}catch(e){}
+function load(){window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag("js",new Date());var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtm.js?id=GTM-KQD582RZ";document.head.appendChild(s)}
+function set(x){try{localStorage.setItem(K,x)}catch(e){}document.getElementById("ck").hidden=true;if(x==="yes")load()}
+if(v==="yes"){load();return}if(v==="no")return;
+var b=document.getElementById("ck");b.hidden=false;document.getElementById("ck-yes").onclick=function(){set("yes")};document.getElementById("ck-no").onclick=function(){set("no")};})();
+</script>
 </body>
 </html>
