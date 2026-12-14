@@ -200,7 +200,19 @@ nav .btn{padding:8px 14px;min-height:42px}
 .herofig img{display:block;width:100%;height:auto}
 .herofig figcaption{position:absolute;right:clamp(10px,3%,32px);top:clamp(10px,5%,40px);display:flex;flex-direction:column;align-items:flex-end;gap:8px}
 .herofig .bang{background:#fff;border:2.5px solid var(--navy);border-radius:10px;box-shadow:4px 4px 0 var(--navy);padding:6px 14px;font-size:clamp(18px,2.6vw,32px);line-height:1.05;text-align:right;max-width:12em}
-.book{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px);align-items:center}
+.booksintro h2{margin-bottom:10px}.booksintro p{margin:0 0 4px}
+.books{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,36px);margin-top:clamp(20px,3vw,28px)}
+.bk{padding:clamp(18px,2.5vw,26px);display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:22px;align-items:center}
+.bk .cover{max-width:none;box-shadow:5px 5px 0 var(--navy)}
+.mno{display:inline-block;font:400 18px/1 Bangers,sans-serif;letter-spacing:1.5px;background:var(--navy);color:var(--gold);padding:6px 10px;border-radius:6px}
+.bk h3{font:400 clamp(26px,2.8vw,34px)/1.05 Bangers,sans-serif;letter-spacing:1px;margin:10px 0 8px}
+.bk p{margin:0 0 14px}
+.bk .cta{display:flex;flex-wrap:wrap;gap:10px}
+.soonbtn{opacity:.75;cursor:default}
+.soonbtn:hover{transform:none;box-shadow:4px 4px 0 var(--navy)}
+.whichfirst{margin-top:18px;font-weight:800;text-align:left}
+@media(max-width:900px){.books{grid-template-columns:1fr}}
+@media(max-width:480px){.bk{grid-template-columns:1fr}.bk .cover{max-width:240px}}
 .cover{display:block;max-width:330px;width:100%;height:auto;justify-self:center;border:3px solid var(--navy);border-radius:10px;box-shadow:8px 8px 0 var(--navy)}
 .spy p{font-size:17px;max-width:34em}
 .spy .btn{font-family:Bangers,sans-serif;font-weight:400;font-size:20px;letter-spacing:1.2px}
@@ -213,7 +225,6 @@ nav .btn{padding:8px 14px;min-height:42px}
 .pn h3{font-size:28px;color:var(--navy)}
 .pn p{font-size:15px;margin:4px 0 10px}
 .pn a{font:800 15px "Nunito Sans"}
-@media(max-width:820px){.book{grid-template-columns:1fr}}
 @media(max-width:560px){.herofig figcaption{position:static;align-items:flex-start;padding:12px;border-top:2.5px solid var(--navy)}}
 </style>
 <section class="band spy" id="spy-academy">
@@ -221,21 +232,26 @@ nav .btn{padding:8px 14px;min-height:42px}
     <img src="assets/book/scene.webp" alt="Leo, Iker and Mei hike up the mountain path at dusk with SOM floating above them, the Wonder Spy Academy glowing above the waterfall" width="1600" height="900" loading="lazy">
     <figcaption><span class="stamp">TOP SECRET</span><span class="bang">A spy school for curious minds</span></figcaption>
   </figure>
-  <div class="wrap book">
-    <img class="cover" src="assets/book/cover-front.webp" alt="Cover of Wonder Spy Academy Mission 001: The Secret Invitation by Gosia Dzienisowicz" width="640" height="960" loading="lazy">
-    <div>
-      <h2>Wonder Spy Academy</h2>
-      <p><b>Two new recruits. One secret invitation.</b> A funny, illustrated chapter book with real codes, riddles and a hidden-fox hunt inside, for curious readers ages 6–9.</p>
-      <ul class="cast" aria-label="The cast">
-        <li><b>AGENT I</b> Iker, inventor</li><li><b>AGENT L</b> Leo, codebreaker</li><li><b>AGENT M</b> Mei, detective</li><li><b>SOM</b> Honorary Junior Agent</li><li><b>DIRECTOR W</b></li>
-      </ul>
-      <div class="cta">
-        <a class="btn btn-gold" href="https://www.amazon.com/dp/B0HTWTZZJF">Paperback · $12.99</a>
-        <a class="btn btn-line" href="https://www.amazon.com/dp/B0HTWQHH54">Read on Kindle</a>
-        <a class="btn btn-line" href="wonder-spy-academy/">About the book</a>
-      </div>
-    </div>
+  <div class="wrap booksintro">
+    <h2>Wonder Spy Academy</h2>
+    <p>Funny, illustrated chapter books with real codes to crack, riddles, and hidden foxes to spot in every mission. Mission 002 adds a golden-deer hunt. For curious readers ages 6–9.</p>
+    <ul class="cast" aria-label="The cast">
+      <li><b>AGENT I</b> Iker, inventor</li><li><b>AGENT L</b> Leo, codebreaker</li><li><b>AGENT M</b> Mei, detective</li><li><b>SOM</b> Honorary Junior Agent</li><li><b>DIRECTOR W</b></li>
+    </ul>
   </div>
+  <ol class="wrap books">
+    <li class="bk panel">
+      <img class="cover" src="assets/book/cover-front.webp" alt="Cover of Wonder Spy Academy Mission 001: The Secret Invitation by Gosia Dzienisowicz" width="640" height="960" loading="lazy">
+      <div><span class="mno">MISSION 001</span><h3>The Secret Invitation</h3><p><b>Two new recruits. One secret invitation.</b></p>
+      <div class="cta"><a class="btn btn-gold" href="https://www.amazon.com/dp/B0HTWTZZJF">Paperback · $12.99</a><a class="btn btn-line" href="https://www.amazon.com/dp/B0HTWQHH54">Kindle</a></div></div>
+    </li>
+    <li class="bk panel">
+      <img class="cover" src="assets/book/cover-mission-002.webp" alt="Cover of Wonder Spy Academy Mission 002: The Mystery of the Red Fox by Gosia Dzienisowicz" width="640" height="960" loading="lazy">
+      <div><span class="mno">MISSION 002 · NEW</span><h3>The Mystery of the Red Fox</h3><p><b>A stolen needle, a hidden workshop, and a fox who remembers.</b></p>
+      <div class="cta"><a class="btn btn-gold" href="https://www.amazon.com/dp/B0HVPNXZWC">Paperback</a><a class="btn btn-line" href="https://www.amazon.com/dp/B0HTWF856J">Kindle</a></div></div>
+    </li>
+  </ol>
+  <p class="wrap whichfirst"><a href="which-mission-first/">Which mission first?</a> · <a href="wonder-spy-academy/">About Mission 001</a></p>
   <div class="wrap panels">
     <div class="pn panel"><img src="assets/cast/mei.webp" alt="" width="319" height="619" loading="lazy"><div><h3>Free Recruit Kit</h3><p>Cipher wheel, ID cards, badges, Agent Notes, Fox Spotter and a certificate. Free to print.</p><a href="recruit/">Get the free kit →</a></div></div>
     <div class="pn panel"><img src="assets/cast/som.webp" alt="" width="276" height="496" loading="lazy"><div><h3>Answers and hints</h3><p>Stuck on a puzzle from the book? Hints first, answers hidden until you tap Reveal.</p><a href="answers/">Go to the answers →</a></div></div>
@@ -265,10 +281,10 @@ nav .btn{padding:8px 14px;min-height:42px}
 <section class="band teaser" id="signup">
   <div class="wrap">
     <div>
-      <span class="soon">COMING SOON</span>
-      <h2>Mission 002:<br>The Mystery of the Red Fox</h2>
-      <p class="hook">THE FOX IS WATCHING. GET READY.</p>
-      <p>Get the next secret mission first, plus new free printables for young agents.</p>
+      <span class="soon">NEW · MISSION 002</span>
+      <h2>The Mystery of the Red Fox</h2>
+      <p class="hook">A stolen needle, a hidden workshop, and a fox who remembers.</p>
+      <p>Sign up to hear about Mission 003 first, plus new free printables for young agents. <a href="which-mission-first/">Which mission first?</a></p>
     </div>
     <form class="sform" id="sf" novalidate>
       <b>Get the next secret mission first</b>
