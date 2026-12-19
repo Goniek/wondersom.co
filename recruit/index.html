@@ -60,8 +60,17 @@
       <span class="stamp">TOP SECRET</span>
       <p class="kicker" style="margin-top:18px">From Wonder Spy Academy · Mission 001</p>
       <h1>Your Recruit Kit</h1>
-      <p class="lead">The free printable kit from page 63 of <i>Mission 001: The Secret Invitation</i>. Download it, print it at home, and your young agent is ready to train with Leo's number code. No sign-up, no login.</p>
-      <div class="cta"><a class="btn btn-gold" href="../downloads/wonder-spy-academy-recruit-kit.pdf" download>Download the whole kit (PDF, 6 pages)</a><a class="btn" href="#kit">Pick single pages</a></div>
+      <p class="lead">The free printable kit from page 63 of <i>Mission 001: The Secret Invitation</i>. Print it at home, and your young agent is ready to train with Leo's number code. Free, always.</p>
+      <form class="sform kitform" id="kitform" novalidate style="max-width:34em">
+        <b>Get the kit (PDF, 6 pages)</b>
+        <label for="em-k">Parent's email: we'll unlock the download right here and tell you when Mission 003 is out</label>
+        <input id="em-k" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+        <button class="btn btn-gold" type="submit">Unlock the Recruit Kit</button>
+        <p class="msg" role="status"></p>
+        <p class="fine">For grown-ups 18+. Please don't enter a child's name or email. Unsubscribe anytime. <a href="../privacy.html">Privacy policy</a>.</p>
+      </form>
+      <div class="cta" id="kitdl" style="margin-top:12px;display:none"><a class="btn btn-gold" href="../downloads/wonder-spy-academy-recruit-kit.pdf" download>Download the whole kit (PDF, 6 pages)</a><a class="btn" href="#kit">Pick single pages</a></div>
+      <p class="fine" style="margin:10px 0 0"><a href="#kit" id="skip">No email? Pick single pages below.</a></p>
       <p style="margin:14px 0 0;font-weight:800"><a href="../rekrut/" hreflang="pl" lang="pl">Po polsku: Zestaw Rekruta</a></p>
     </div>
     <div class="note panel"><b>For grown-ups</b>
@@ -146,7 +155,10 @@ function mlSubmit(f,em,msg){
  const b=f.querySelector("button");b.disabled=true;msg.style.color="#102344";msg.textContent="Sending…";
  const d=new FormData();d.append("fields[email]",v);d.append("ml-submit","1");d.append("anticsrf","true");
  fetch("https://assets.mailerlite.com/jsonp/2850900/forms/206131480028514008/subscribe",{method:"POST",body:d}).then(r=>r.json()).then(j=>{
-  if(j&&j.success){msg.textContent="Almost done! Check your inbox and tap the confirm link. Your Agent Cipher Wheel is on its way.";f.reset();}
+  if(j&&j.success){
+   if(f.id==="kitform"){msg.textContent="Unlocked! Your download is ready below. Check your inbox and tap the confirm link to get Mission 003 news.";document.getElementById("kitdl").style.display="flex";f.reset();}
+   else{msg.textContent="Almost done! Check your inbox and tap the confirm link. Your Agent Cipher Wheel is on its way.";f.reset();}
+  }
   else{throw new Error("x")}
  }).catch(()=>{msg.style.color="#A32D2D";msg.textContent="Something went wrong. Please try again, or email hello@wondersom.co.";}).finally(()=>{b.disabled=false});
 }
