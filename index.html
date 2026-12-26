@@ -211,6 +211,7 @@ nav .btn{padding:8px 14px;min-height:42px}
 .soonbtn:hover{transform:none;box-shadow:4px 4px 0 var(--navy)}
 .whichfirst{margin-top:18px;font-weight:800;text-align:left}
 @media(max-width:900px){.books{grid-template-columns:1fr}}
+@media(min-width:901px){.books{grid-template-columns:repeat(3,minmax(0,1fr))}.books .bk{grid-template-columns:1fr;align-content:start}}
 @media(max-width:480px){.bk{grid-template-columns:1fr}.bk .cover{max-width:240px}}
 .cover{display:block;max-width:330px;width:100%;height:auto;justify-self:center;border:3px solid var(--navy);border-radius:10px;box-shadow:8px 8px 0 var(--navy)}
 .spy p{font-size:17px;max-width:34em}
@@ -233,7 +234,7 @@ nav .btn{padding:8px 14px;min-height:42px}
   </figure>
   <div class="wrap booksintro">
     <h2>Wonder Spy Academy</h2>
-    <p>Funny, illustrated chapter books with real codes to crack, riddles, and hidden foxes to spot in every mission. Mission 002 adds a golden-deer hunt. For curious readers ages 6–9.</p>
+    <p>Funny, illustrated chapter books with real codes to crack, riddles, and hidden foxes to spot in every mission. Missions 002 and 003 add a golden-deer hunt. For curious readers ages 6–9.</p>
     <ul class="cast" aria-label="The cast">
       <li><b>AGENT I</b> Iker, inventor</li><li><b>AGENT L</b> Leo, codebreaker</li><li><b>AGENT M</b> Mei, detective</li><li><b>SOM</b> Honorary Junior Agent</li><li><b>DIRECTOR W</b></li>
     </ul>
@@ -246,11 +247,16 @@ nav .btn{padding:8px 14px;min-height:42px}
     </li>
     <li class="bk panel">
       <img class="cover" src="assets/book/cover-mission-002.webp" alt="Cover of Wonder Spy Academy Mission 002: The Mystery of the Red Fox by Gosia Dzienisowicz" width="640" height="960" loading="lazy">
-      <div><span class="mno">MISSION 002 · NEW</span><h3>The Mystery of the Red Fox</h3><p><b>A stolen needle, a hidden workshop, and a fox who remembers.</b></p>
+      <div><span class="mno">MISSION 002</span><h3>The Mystery of the Red Fox</h3><p><b>A stolen needle, a hidden workshop, and a fox who remembers.</b></p>
       <div class="cta"><a class="btn btn-gold" href="https://www.amazon.com/dp/B0HVPNXZWC">Paperback</a><a class="btn btn-line" href="https://www.amazon.com/dp/B0HTWF856J">Kindle</a></div></div>
     </li>
+    <li class="bk panel">
+      <img class="cover" src="assets/book/cover-mission-003.webp" alt="Cover of Wonder Spy Academy Mission 003: The Secret of the Golden Deer by Gosia Dzienisowicz" width="640" height="960" loading="lazy">
+      <div><span class="mno">MISSION 003 · NEW</span><h3>The Secret of the Golden Deer</h3><p><b>One golden deer, one stone door, and one copycat who wants in.</b></p>
+      <div class="cta"><a class="btn btn-gold" href="https://www.amazon.com/dp/B0HX3LQS9V">Paperback · $12.99</a><a class="btn btn-line" href="wonder-spy-academy/mission-003/">Look inside</a></div></div>
+    </li>
   </ol>
-  <p class="wrap whichfirst"><a href="which-mission-first/">Which mission first?</a> · <a href="wonder-spy-academy/">About Mission 001</a></p>
+  <p class="wrap whichfirst"><a href="which-mission-first/">Which mission first?</a> · <a href="wonder-spy-academy/">About Mission 001</a> · <a href="wonder-spy-academy/mission-003/">About Mission 003</a></p>
   <div class="wrap panels">
     <div class="pn panel"><img src="assets/cast/mei.webp" alt="" width="319" height="619" loading="lazy"><div><h3>Free Recruit Kit</h3><p>Cipher wheel, ID cards, badges, Agent Notes, Fox Spotter and a certificate. Free to print.</p><a href="recruit/">Get the free kit →</a></div></div>
     <div class="pn panel"><img src="assets/cast/som.webp" alt="" width="276" height="496" loading="lazy"><div><h3>Answers and hints</h3><p>Stuck on a puzzle from the book? Hints first, answers hidden until you tap Reveal.</p><a href="answers/">Go to the answers →</a></div></div>
@@ -280,10 +286,10 @@ nav .btn{padding:8px 14px;min-height:42px}
 <section class="band teaser" id="signup">
   <div class="wrap">
     <div>
-      <span class="soon">NEW · MISSION 002</span>
-      <h2>The Mystery of the Red Fox</h2>
-      <p class="hook">A stolen needle, a hidden workshop, and a fox who remembers.</p>
-      <p>Sign up to hear about Mission 003 first, plus new free printables for young agents. <a href="which-mission-first/">Which mission first?</a></p>
+      <span class="soon">NEW · MISSION 003</span>
+      <h2>The Secret of the Golden Deer</h2>
+      <p class="hook">One golden deer, one stone door, and one copycat who wants in.</p>
+      <p>Sign up to hear about the next mission first, plus new free printables for young agents. <a href="which-mission-first/">Which mission first?</a></p>
     </div>
     <form class="sform" id="sf" novalidate>
       <b>Get the next secret mission first</b>

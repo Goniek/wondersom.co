@@ -63,7 +63,7 @@
       <p class="lead">The free printable kit from page 63 of <i>Mission 001: The Secret Invitation</i>. Print it at home, and your young agent is ready to train with Leo's number code. Free, always.</p>
       <form class="sform kitform" id="kitform" novalidate style="max-width:34em">
         <b>Get the kit (PDF, 6 pages)</b>
-        <label for="em-k">Parent's email: we'll unlock the download right here and tell you when Mission 003 is out</label>
+        <label for="em-k">Parent's email: we'll unlock the download right here and tell you when the next mission is out</label>
         <input id="em-k" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
         <button class="btn btn-gold" type="submit">Unlock the Recruit Kit</button>
         <p class="msg" role="status"></p>
@@ -117,10 +117,10 @@
 <section class="band teaser" id="signup">
   <div class="wrap">
     <div>
-      <span class="soon">NEW · MISSION 002</span>
-      <h2>The Mystery of the Red Fox</h2>
-      <p class="hook">A stolen needle, a hidden workshop, and a fox who remembers.</p>
-      <p>Sign up to hear about Mission 003 first, plus new free printables for young agents. <a href="../which-mission-first/">Which mission first?</a></p>
+      <span class="soon">NEW · MISSION 003</span>
+      <h2>The Secret of the Golden Deer</h2>
+      <p class="hook">One golden deer, one stone door, and one copycat who wants in.</p>
+      <p>Sign up to hear about the next mission first, plus new free printables for young agents. <a href="../which-mission-first/">Which mission first?</a></p>
     </div>
     <form class="sform" novalidate>
       <b>Get the next secret mission first</b>
@@ -156,7 +156,7 @@ function mlSubmit(f,em,msg){
  const d=new FormData();d.append("fields[email]",v);d.append("ml-submit","1");d.append("anticsrf","true");
  fetch("https://assets.mailerlite.com/jsonp/2850900/forms/206131480028514008/subscribe",{method:"POST",body:d}).then(r=>r.json()).then(j=>{
   if(j&&j.success){
-   if(f.id==="kitform"){msg.textContent="Unlocked! Your download is ready below. Check your inbox and tap the confirm link to get Mission 003 news.";document.getElementById("kitdl").style.display="flex";f.reset();}
+   if(f.id==="kitform"){msg.textContent="Unlocked! Your download is ready below. Check your inbox and tap the confirm link to get next-mission news.";document.getElementById("kitdl").style.display="flex";f.reset();}
    else{msg.textContent="Almost done! Check your inbox and tap the confirm link. Your Agent Cipher Wheel is on its way.";f.reset();}
   }
   else{throw new Error("x")}
