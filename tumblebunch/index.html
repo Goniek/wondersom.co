@@ -53,7 +53,7 @@
 .sec .lead{margin:0 0 26px}
 .friends{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
 .friends li{overflow:hidden}
-.friends img{display:block;width:100%;border-bottom:2.5px solid var(--navy)}
+.friends img{display:block;width:100%;aspect-ratio:528/410;object-fit:cover;object-position:top;border-bottom:2.5px solid var(--navy)}
 .friends div{padding:16px 18px 20px}
 .friends h3{font-size:24px}
 .friends p{margin:6px 0 0;font-size:16px;color:var(--soft)}
@@ -69,7 +69,8 @@
 .peek p{margin:16px 0 0;font-weight:800}
 .game .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
 .game img{display:block;width:100%;border:3px solid var(--navy);border-radius:10px;box-shadow:8px 8px 0 var(--navy)}
-.game summary{font-weight:800;cursor:pointer;padding:8px 0}
+.peek details p{font-weight:400;margin:4px 0 0}
+.peek summary,.game summary{font-weight:800;cursor:pointer;padding:8px 0}
 .game details p{margin:4px 0 0}
 .has{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 34px}
 .has li{border-left:8px solid var(--gold);padding:2px 0 2px 16px;font-weight:800;font-size:18px}
@@ -123,9 +124,9 @@
   <div class="wrap">
     <h2 style="margin-bottom:26px">Look inside</h2>
     <ul class="peek">
-      <li><div class="spread"><img src="../assets/tumblebunch/p14.webp" alt="Story page: The sun went down. The Hollow went blue, then deep blue, then dark." width="900" height="900" loading="lazy"><img src="../assets/tumblebunch/p15.webp" alt="Tola the owl holds a lit lantern while Moss the bear holds her wing under a crescent moon" width="900" height="900" loading="lazy"></div><p>“I am an owl,” said Tola. “And I do not like the dark. Those are both true.”</p></li>
-      <li><div class="spread"><img src="../assets/tumblebunch/p16.webp" alt="Dot the fawn runs far ahead of Moss and Tola. “This way!”" width="900" height="900" loading="lazy"><img src="../assets/tumblebunch/p17.webp" alt="Dot trips over a root, runs on, then lands on top of Rory the fox" width="900" height="900" loading="lazy"></div><p>“Oops! Rory, are YOU okay?”</p></li>
-      <li><div class="spread"><img src="../assets/tumblebunch/p26.webp" alt="Story page: Tola looked. And looked. And LOOKED." width="900" height="900" loading="lazy"><img src="../assets/tumblebunch/p27.webp" alt="Tola points a wing at a path of white stones going up the hill while the others stare" width="900" height="900" loading="lazy"></div><p>“There! White stones, all in a row. That's the way up!”</p></li>
+      <li><div class="spread"><img src="../assets/tumblebunch/p14.webp" alt="Story page with night-time grass. The words are written out below" width="900" height="900" loading="lazy"><img src="../assets/tumblebunch/p15.webp" alt="Tola the owl holds a lit lantern while Moss the bear holds her wing under a crescent moon" width="900" height="900" loading="lazy"></div><p>“I am an owl,” said Tola. “And I do not like the dark. Those are both true.”</p><details><summary>Read pages 14 and 15 as text</summary><p>The sun went down. The Hollow went blue, then deep blue, then dark.<br>“I am an owl,” said Tola. “And I do not like the dark. Those are both true.”<br>“Hold my paw,” said Moss.<br>So she did.</p></details></li>
+      <li><div class="spread"><img src="../assets/tumblebunch/p16.webp" alt="Moss and Tola walk with a lantern while Dot the fawn runs far ahead" width="900" height="900" loading="lazy"><img src="../assets/tumblebunch/p17.webp" alt="Dot tumbles, jumps up, then lands on top of Rory the fox" width="900" height="900" loading="lazy"></div><p>“Oops! Rory, are YOU okay?”</p><details><summary>Read pages 16 and 17 as text</summary><p>Dot ran ahead. “This way!”<br>Dot tripped over a root. “Oops! I'm okay!”<br>Dot ran ahead again. “THIS way!”<br>Dot tripped over nothing at all. “Oops! Still okay!”<br>Dot tripped over Rory. “Oops! Rory, are YOU okay?”</p></details></li>
+      <li><div class="spread"><img src="../assets/tumblebunch/p26.webp" alt="Story page with night-time grass. The words are written out below" width="900" height="900" loading="lazy"><img src="../assets/tumblebunch/p27.webp" alt="Tola points a wing at a path of white stones going up the hill while the others stare" width="900" height="900" loading="lazy"></div><p>“There! White stones, all in a row. That's the way up!”</p><details><summary>Read pages 26 and 27 as text</summary><p>“Which way?” said Dot.<br>“Wait,” said Tola. “I need to think about this.”<br>Tola looked. And looked. And LOOKED.<br>“There! White stones, all in a row. That's the way up!”<br>Nobody else had noticed. Only Tola.</p></details></li>
     </ul>
   </div>
 </section>
@@ -136,7 +137,7 @@
       <p class="lead">“I'M BEING QUIET,” said a bush, very loudly. Rory is hiding in there. So is one little firefly.</p>
       <details><summary>Show me where</summary><p>On a big leaf, just below Rory's tail. There's a firefly hiding on every spread of the book.</p></details>
     </div>
-    <img src="../assets/tumblebunch/bush.webp" alt="A leafy bush with two orange fox ears and a big fluffy fox tail sticking out of the top" width="1000" height="767" loading="lazy">
+    <img src="../assets/tumblebunch/bush.webp" alt="A leafy bush with two orange fox ears and a big fluffy fox tail sticking out of the top" width="1000" height="862" loading="lazy">
   </div>
 </section>
 <section class="band sec" style="background:var(--butter);border-block:2.5px solid var(--navy)">
